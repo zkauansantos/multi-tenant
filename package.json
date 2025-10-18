@@ -1,0 +1,32 @@
+{
+  "name": "live064",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/node": "^22.13.1",
+    "@typescript-eslint/eslint-plugin": "^8.23.0",
+    "@typescript-eslint/parser": "^8.23.0",
+    "eslint": "8",
+    "prisma": "^6.17.1",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  },
+  "prisma": {
+    "schema": "./prisma/schema/schema.prisma"
+  },
+  "dependencies": {
+    "@fastify/jwt": "^9.0.3",
+    "@prisma/client": "^6.17.1",
+    "bcryptjs": "^2.4.3",
+    "fastify": "^5.2.1",
+    "zod": "^4.1.12"
+  }
+}
